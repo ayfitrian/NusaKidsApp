@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NusaKids" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.NusaKids" parent="Base.Theme.NusaKids" />
+
+    <style name="Theme.NusaKids.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/teal_dark</item>
+        <item name="postSplashScreenTheme">@style/Theme.NusaKids</item>
+    </style>
+
+</resources>
