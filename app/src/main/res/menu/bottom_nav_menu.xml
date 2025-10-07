@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_beranda"
+        android:title="@string/beranda" />
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/jelajahi" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/ic_riwayat"
+        android:title="@string/riwayat" />
+</menu>
